@@ -1,5 +1,7 @@
 # Axial-vector model: manuscript revision and referee response
 
+**按主题找文件：** [仓库分类导航](docs/repository-management/TOPIC_MAP.md) · [当前项目状态](PROJECT_STATUS.md)
+
 - Shared research standards: [central standards index](https://github.com/lm846802297-bit/high-energy-theory-research/blob/142267bc803c90aa681110293b66b73947bbcaa1/docs/governance/CENTRAL_STANDARDS_INDEX.md); exact adopted revision: [research/standards-lock.yaml](research/standards-lock.yaml)
 - Project compute-policy entry point: [RESEARCH_COMPUTE_POLICY.md](RESEARCH_COMPUTE_POLICY.md) (adopts the pinned central policy)
 
@@ -49,7 +51,7 @@ PR #140 已合并，B.13/B.16 首批整合进入 main。B.16 10 MeV 相空间账
 
 ## 论文与审稿材料
 
-- [论文基线 PDF](archive/manuscript-baselines/axial_vector_model_building-v6.pdf) 和 [原始审稿报告](审稿意见-gpt/原始审稿材料/dw13678_report_1_a.pdf)。
+- [论文源码快照与使用边界](overleaf-source/README.md) 和 [审稿原始材料目录](审稿意见-gpt/原始审稿材料/README.md)。带署名的 v6 基线 PDF 不在默认分支。
 - [Overleaf 源码归档](overleaf-source/axial-vector-model-building-v6/)：包含 `main.tex`、`main-v1.tex` 至 `main-v6.tex`、参考文献数据库、图表及随源包提供的回复信材料。编译时请将该目录作为项目根目录，并在 Overleaf 选择所需主文文件。当前环境尚未完成该归档的完整编译验证；两张较大的图经过 PDF 重新编码。
 - [正式回复 TeX](Replies_to_Referee_3_referee_facing_2026-11-04.tex) 与 [PDF](Replies_to_Referee_3_referee_facing_2026-11-04.pdf)：最终匹配源/PDF 已由 [GitHub Actions run #43767527054](https://github.com/lm846802297-bit/axial-vector-review-response/actions/runs/43767527054) 独立编译和验收，共 64 页，500,973 bytes，SHA-256 `f5f7f5c24bc04b3901f26d261d18b64ec876a2680dee23c7b3b1964abf3e1819`。原第 43 页 2,253 字符完整图注逐字保留并移至图后正文；第 44/45 页续句分页亦已修复。64 页视觉检查、引用、字体和页边界检查通过。详见 [正式回复信最终排版验收](docs/repository-management/REPLY_LETTER_FINAL_ACCEPTANCE_2026-11-16.md)。这是排版验收，不代表超新星物理结果已验证。
 - [2026-10-28 回复信历史源](<archive/reply-letter/versions/Replies_to_Referee_3_referee_facing_2026-10-28.tex>)：历史副本，仅用于版本追溯，不作为当前回复信主线。

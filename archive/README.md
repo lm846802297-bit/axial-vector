@@ -8,7 +8,7 @@
 | [reply-letter/versions/](reply-letter/versions/) | 2026-10-28、2026-11-03 历史回复 TeX | 不作为当前提交源 |
 | [research/major1-higgs-scalar-mixing/2026-10/](research/major1-higgs-scalar-mixing/2026-10/) | Portal 合并指南、v65/v66、早期单圈复核 | 历史材料；当前入口为 `research/major1-higgs-scalar-mixing-20261109/README.md` |
 | [referee-analysis/2026-10/](referee-analysis/2026-10/) | 中微子电荷分析与审稿逐条对照表 | 历史分析，不是当前任务状态 |
-| [manuscript-baselines/](manuscript-baselines/) | 原论文 v6 基线 PDF | 只读事实基线；源码快照另见 `overleaf-source/` |
+| [Overleaf 源码快照说明](../overleaf-source/README.md) | 论文 v6 源码存档 | 带署名的论文基线 PDF 不在默认分支；源码快照不等于当前工作稿 |
 
 不覆盖历史文件；v65/v66 是顺序版本而非重复件。原始审稿报告的两个 PDF 变体分别保存在 `审稿意见-gpt/原始审稿材料/`。所有迁移仅改变路径，精确映射、文件大小和 Git blob SHA 见 [迁移清单](../docs/repository-management/ROOT_RELOCATION_MANIFEST_2026-11-17.csv)。
 

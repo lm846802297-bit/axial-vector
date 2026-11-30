@@ -4,6 +4,8 @@ This directory contains the scientific source records, calculations, tests, nume
 
 ## Canonical navigation
 
+- [仓库分类导航：按物理专题](../docs/repository-management/TOPIC_MAP.md)：从任一专题找到证据、独立运行归档和历史材料。
+
 - [Main research index — 2026-11-17](MAIN_RESEARCH_INDEX_2026-11-13.md): current workstream map, integration history, acceptance labels and scientific claim boundaries.
 - [RC-001 VLL–Higgs–Singlet UV–EFT archive](rc001-vll-higgs-singlet-uv-eft/README.md): frozen 480-file source snapshot, exact Git-blob verified against `high-energy-theory-research` main commit `b2dd8f7e4427d0292bc299d273c780c05021fdab`; kept separate from the active Major 1 scalar two-point calculations.
 - [RC-001 model interface](major1-higgs-scalar-mixing-20261109/RC001_UPSTREAM_INTERFACE.md): model-specific map and transfer conditions for the archived UV–EFT calculations.

@@ -1,5 +1,7 @@
 # 审稿修订项目入口
 
+**按主题找文件：** [仓库分类导航](docs/repository-management/TOPIC_MAP.md) · [当前项目状态](PROJECT_STATUS.md)
+
 更新日期：2026-11-24。
 
 > **当前状态（2026-11-24）：** PR #140 已合并，B.13/B.16 首批整合进入 main。独立 Croon/Lai vector benchmark 正通过 PR [#123](https://github.com/lm846802297-bit/axial-vector-review-response/pull/123) 审查。PR #123 分支有 2,540 个 Git-tree 条目（2,375 个文件、165 个目录）、907 份 Markdown/text 文件（658 `.md`、249 `.txt`）和 140 个工作流。462 份基线文档已 disposition；445 份补充文档中 183 PASS_WITH_NOTES、6 HISTORICAL、256 PENDING，其中 237 份既有文档（233 份 RC-001 归档和 4 份低质量轴矢量文档）及 19 份新增 Croon/C1 文档仍待逐项内容审查；C1 高阶计算的 SHA256SUMS 文本清单已单独登记为 PASS_WITH_NOTES。26 份新增 Croon/C1 文档中另有 7 份已完成内容审查。140 个工作流均已登记：125 个 REVIEWED_WITH_NOTES、1 个 ACTIVE、14 个 HISTORICAL_CANDIDATE、0 个 PENDING。15 个 Croon/Lai A0/C1 工作流已逐项静态审查；4 个缺少分支保护的写权限工作流已修复；C1 六质量点 Actions 扫描已改为只读的 10 MeV reduced-grid 独立验证。C1 10 MeV 结果是纯矢量 benchmark，外层 25–100 km 半康普顿 opacity 未纳入，不是最终 SN1987A 排除曲线，也不是轴矢量约束。Fig. 7 +92.4284% 偏差仍未解决。详细状态以 [PROJECT_STATUS.md](PROJECT_STATUS.md) 顶部最新记录为准.
@@ -78,7 +80,7 @@
 
 ## 原始只读基线
 
-- `archive/manuscript-baselines/axial_vector_model_building-v6.pdf`：当前存档论文基线，用于核对当前版本内部公式、符号与论证的一致性。
+- 带署名的 v6 基线 PDF 不在默认分支；可在[源码快照说明](overleaf-source/README.md)查找版本材料和使用边界。
 - `审稿意见-gpt/原始审稿材料/dw13678_report_1_a.pdf`：原始审稿报告。
 - `审稿意见-gpt/原始审稿材料/dw13678_report_1_a.md`：审稿报告文本版；核对原文措辞时以原始 PDF 为准。
 
