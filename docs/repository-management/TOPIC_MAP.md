@@ -18,6 +18,15 @@
 - **查某个脚本或结果**：先从专题 README 找脚本、输入和适用边界；然后查看同专题的输出与验证记录。[早期脚本索引](../../计算脚本/README.md) 只在需要追溯时使用。
 - **运行归档**：[Croon/Lai C1 10 MeV 纯矢量基准](../../results/C1-10MeV-45229265669-a1/README.md) · [运行清单](../../results/C1-10MeV-45229265669-a1/run_manifest.json) · [验证报告](../../results/C1-10MeV-45229265669-a1/validation_report.json)。纯矢量基准不是轴矢量限制。
 
+### 常用资料的实际位置
+
+本地旧副本与 GitHub 的目录结构可能不同。在 GitHub 上，按以下路径找已有文件，不需要把本地副本再上传一份：
+
+- **当前回复与进度**：[正式 TeX](../../Replies_to_Referee_3_referee_facing_2026-11-04.tex)、[配套 PDF](../../Replies_to_Referee_3_referee_facing_2026-11-04.pdf)、[项目状态](../../PROJECT_STATUS.md)、[正文同步清单](../../审稿意见-gpt/当前执行/论文修改与一致性核查/2026-11-03/论文正文待同步修改清单_2026-11-03.md)。同步清单是内部工作记录，不是给审稿人的回复信。
+- **审稿资料与论文基线**：[审稿原始材料说明](../../审稿意见-gpt/原始审稿材料/README.md)、[Overleaf 源码归档说明](../../overleaf-source/README.md)。带个人信息的本地稿件、投稿记录和 Windows 快捷方式不属于公开导航。
+- **专题研究与计算**：[Higgs–singlet 混合](../../research/major1-higgs-scalar-mixing-20261109/README.md)、[中微子与可选 seesaw](../../research/major3-neutrino-response-optional-seesaw-20261117/README.md)、[恒星冷却](../../research/stellar-cooling-constraints-20261105/README.md)、[计算脚本索引](../../计算脚本/README.md)。
+- **历史版本和工作规范**：[旧回复信](../../archive/reply-letter/versions)、[早期逐条审稿分析](../../archive/referee-analysis/2026-10)、[Higgs 旧稿、讲解与独立复核](../../archive/research/major1-higgs-scalar-mixing/2026-10)、[回复写作规范](../../审稿意见-gpt/写作规范/审稿回复写作原则.md)。归档只用于追溯，不作为当前版本。
+
 ## 按物理专题查阅
 
 | 专题 | 入口 | 内容与边界 |
