@@ -1,0 +1,174 @@
+{
+  "constraint-template/1_constraint.py": {
+    "sha256": "2121ba2295f3c1fe97994b789a59ce5196a004d621997fd1b34038839519f6d2",
+    "local_path_placeholders": 0
+  },
+  "constraint-template/constraint_lmu-ltau_no_daynight.dat": {
+    "sha256": "7935ef007140728e90df551c20211cbd066cc0182bbd859614399d475cd722ad",
+    "local_path_placeholders": 0
+  },
+  "constraint-template/constraint_lmu-ltau_with_daynight.dat": {
+    "sha256": "cf36f1934605e481690e91488e1b55fab2b56f3818e33166ecbeaa81a138c6a9",
+    "local_path_placeholders": 0
+  },
+  "constraint-template/constraint_lmu_no_daynight.dat": {
+    "sha256": "32838409e7ce5573db9df793aff9e8e7f89aa558d8720bff0e4803fd7200f45a",
+    "local_path_placeholders": 0
+  },
+  "constraint-template/constraint_lmu_with_daynight.dat": {
+    "sha256": "09cdd637edbbe5d93297eef96d0f7eb28739b55df17d8d36664137b6aad56fc5",
+    "local_path_placeholders": 0
+  },
+  "constraint-template/ωzlimit_JPARC_μ-τ.dat": {
+    "sha256": "1079d95dac83f98b94c6d4bfc0595611eb2985325a33b51405ad27a339c10d0d",
+    "local_path_placeholders": 0
+  },
+  "constraint-template/ωzlimit_JPARC_μ.dat": {
+    "sha256": "032d53b4d8f3e7b631bd3d2f1a205bc9cfc4c3250dfb67b903f579679e82a4b3",
+    "local_path_placeholders": 0
+  },
+  "curve-points/neutrino-trident/CCFRevent.csv": {
+    "sha256": "a84b0e51e476452f2acd63c50f6f10909ac0de104baff529536b402782143653",
+    "local_path_placeholders": 0
+  },
+  "curve-points/neutrino-trident/M3phase1.csv": {
+    "sha256": "ece58945dbb9f1c4758b7124e3d1b4aad0e665cf9eb10e1628d6067efc76a5f1",
+    "local_path_placeholders": 0
+  },
+  "curve-points/neutrino-trident/M3phase2.csv": {
+    "sha256": "9dd1d4ef4397728af512ddb897ea02ca3680188b2cbd2fbdd23e1883e7c80643",
+    "local_path_placeholders": 0
+  },
+  "curve-points/neutrino-trident/NA64mu.csv": {
+    "sha256": "db5f46ba414c1f487d7e7a59ae41e81bf228021e6cc6ded68f5d3cc0b9afd16b",
+    "local_path_placeholders": 0
+  },
+  "curve-points/neutrino-trident/NA64mufuture.csv": {
+    "sha256": "bc9ce8ca3d4fbdac46c5b941041f3a8a4bf1c8cdaa0c025c3268f3369d3f325a",
+    "local_path_placeholders": 0
+  },
+  "curve-points/neutrino-trident/PIENU.csv": {
+    "sha256": "6953780d47174ee2df9b831edd028ba46a61484f76a7f260e8a2b2f9b423534d",
+    "local_path_placeholders": 0
+  },
+  "curve-points/neutrino-trident/PIENUga.csv": {
+    "sha256": "770e0d34a631fa788f1ae3beba5e39ebd1c8fe959f09c0a42e20fddf19e94a1d",
+    "local_path_placeholders": 0
+  },
+  "curve-points/neutrino-trident/PIONEER.csv": {
+    "sha256": "726a41617dda8f79a0d77b0551d39eed7abd3185085718bb8784f9bdfa3eb97a",
+    "local_path_placeholders": 0
+  },
+  "curve-points/neutrino-trident/PIONEERga.csv": {
+    "sha256": "dc34909e0dc1df913f867fd5a87879e09d3f876da7c297e0f5010c52c94c7848",
+    "local_path_placeholders": 0
+  },
+  "curve-points/neutrino-trident/acceptancev10.csv": {
+    "sha256": "de0231bd03b44fe00f85967a7d1d299730fb3f37f5437f615e41476f2fb1c3fa",
+    "local_path_placeholders": 0
+  },
+  "curve-points/neutrino-trident/acceptancev100.csv": {
+    "sha256": "008e6702712550a0c85bc2162111b1b879f76d098e3edfaa1dd034a06ccb732e",
+    "local_path_placeholders": 0
+  },
+  "curve-points/neutrino-trident/acceptancev1000.csv": {
+    "sha256": "9a2d965c9587194dded324e0f5e2242d49f88595daa4c9f4d55362c42d04eda6",
+    "local_path_placeholders": 0
+  },
+  "curve-points/neutrino-trident/acceptancev50.csv": {
+    "sha256": "1fe946898170668277b83b40f29e390c3c0f99ed2c2ca67904c9fbd8113c0f7a",
+    "local_path_placeholders": 0
+  },
+  "curve-points/neutrino-trident/acceptancev500.csv": {
+    "sha256": "fa8c1e1eb69e329cce6bc85c61da418c4bd5091ca52f005b3dbb402b3bb835ce",
+    "local_path_placeholders": 0
+  },
+  "curve-points/neutrino-trident/ccfr.csv": {
+    "sha256": "b17625ed03291a9846155b42cebee6d8f39dacab21b208d94c9abba0ccb3d8a2",
+    "local_path_placeholders": 0
+  },
+  "curve-points/neutrino-trident/lm10%.csv": {
+    "sha256": "8fdc27505390604f89413cdf40e93aef577d7301c2ce6993c553a3a2bfeaffe9",
+    "local_path_placeholders": 0
+  },
+  "curve-points/neutrino-trident/lm30%.csv": {
+    "sha256": "1adddf7581c999afa7835ef65cb32d2d5ebd90542bee6e99124be4fe1386e5e0",
+    "local_path_placeholders": 0
+  },
+  "curve-points/neutrino-trident/lmCCFR.csv": {
+    "sha256": "94bca1e5eff9f733be11b133ffb2c4afd25e5474105980e923c5e31f2e9a6f36",
+    "local_path_placeholders": 0
+  },
+  "curve-points/neutrino-trident/lmCHARM2.csv": {
+    "sha256": "b1e62cb830d84922650096790f6509d9cd42130ca58b58407eb262a59dc35a7c",
+    "local_path_placeholders": 0
+  },
+  "curve-points/neutrino-trident/mug-2beamdump.csv": {
+    "sha256": "1c89c9e2c4b96d7950a493c590bf96cccfd907c0570ebba3abaf6f78930ac554",
+    "local_path_placeholders": 0
+  },
+  "curve-points/neutrino-trident/muong-2ga.csv": {
+    "sha256": "30ac63205b8ba18feff0efc5282019c37f08f9d3e4ba74f7d877408f4e8632e2",
+    "local_path_placeholders": 0
+  },
+  "curve-points/neutrino-trident/sm.csv": {
+    "sha256": "77ffac8706f77e7050eeb5662e5b6e461f067132b3c0c5045a5e68c562143e8a",
+    "local_path_placeholders": 0
+  },
+  "curve-points/other/g-2+2s.csv": {
+    "sha256": "a90fc0b2de11bfc7abf81b48cb2b4b858f964b8ede7f218e037b1d5cd80a73fb",
+    "local_path_placeholders": 0
+  },
+  "curve-points/other/g-2-2s.csv": {
+    "sha256": "d1dcda677334723c185c5e3a744b116e3e5d56d5b786c811ce32bd3735ec8196",
+    "local_path_placeholders": 0
+  },
+  "curve-points/other/zto4mu.csv": {
+    "sha256": "4e205b3a2e521813d9aa9c0463e293c55a682082ed0fa021642cff99f7fc3514",
+    "local_path_placeholders": 0
+  },
+  "mathematica/2-3 amplitude.nb": {
+    "sha256": "20f11f437a0261625e453d86816e4e8df369ad15a07e3e9b71511b1d33c65466",
+    "local_path_placeholders": 16
+  },
+  "mathematica/Pi Pho.nb": {
+    "sha256": "72b7b31df38a23907af70b14d773c2cd5c545bb7b2688bb79044fdb8b7b6cdb3",
+    "local_path_placeholders": 0
+  },
+  "mathematica/cross check.nb": {
+    "sha256": "fe3dae3c5730a3605946e5fed7a84520e70a3c30f547761ba93ecac2ae9449df",
+    "local_path_placeholders": 8
+  },
+  "mathematica/mA'xz.nb": {
+    "sha256": "3349d891bae7d7c8acc40e93484142ee6a73b66345f968c41fe271419ffd5810",
+    "local_path_placeholders": 23
+  },
+  "mathematica/pc-2-3 amplitude.nb": {
+    "sha256": "84036d86e3b8d4c6f5b73c3c23f320b0f96d4bb042e942de2d6e3d70a2d4fa9d",
+    "local_path_placeholders": 8
+  },
+  "mathematica/z' amp.nb": {
+    "sha256": "b80d09113f5c003f6a0a778f9ea1160e9e2e3b0a3a883a355f79131fd9d816ac",
+    "local_path_placeholders": 8
+  },
+  "mathematica/π介子衰变test.nb": {
+    "sha256": "afe03be61b1932140242e9668dece0412927221db723ea40f81268f758af1411",
+    "local_path_placeholders": 0
+  },
+  "mathematica/探测器接受率计算.nb": {
+    "sha256": "22491ec67145a5b6d30e4fa1d5a0c078a00755274e53da5d0039b02cb060a3b5",
+    "local_path_placeholders": 5
+  },
+  "notes/axial-model-explanation.zh.md": {
+    "sha256": "a93c3fff9879c00f2b0eba3ed58415052f02d3017c611f341a713c727f5e5ea1",
+    "local_path_placeholders": 0
+  },
+  "notes/higgs-portal-one-loop-check.zh.md": {
+    "sha256": "c19baf8050e95d32e994d05f6d777ceee96d71bc64a8ab8b2fb32079a596f448",
+    "local_path_placeholders": 0
+  },
+  "notes/muon-g-2.tex": {
+    "sha256": "51606a04c17004625f3f6d216961e4a4059934339a4b5749c3182d99bd60de9f",
+    "local_path_placeholders": 0
+  }
+}
