@@ -1,0 +1,119 @@
+\documentclass[12pt]{article}
+\usepackage{amsmath,amssymb,slashed,graphics, setspace}
+\usepackage{xeCJK}  % 中文支持
+\setCJKmainfont{SimSun}  % 设置中文字体
+
+\begin{document}
+	
+	\section{相互作用拉式量}
+	
+	对于轴矢量（axial-vector）相互作用，考虑一个轴矢量玻色子 $A^{\mu}$ 与狄拉克费米子 $\psi$ 的耦合，其相互作用拉氏量为：
+	\begin{equation}
+		\mathcal{L}_{\text{int}} = g_{A} \bar{\psi} \gamma^{\mu} \gamma^{5} \psi \, A_{\mu}
+	\end{equation}
+	
+	其中 $g_{A}$ 为轴矢量耦合常数，$\gamma^{5} = i\gamma^{0}\gamma^{1}\gamma^{2}\gamma^{3}$（在四维中）。
+\section{轴矢量相互作用的单圈顶点振幅}
+	
+	\begin{equation}
+		\bar{u}(p')(ie)\Gamma_{A}^{\mu}u(p) = (ig_{A})^{2}(ie)\mu^{2\epsilon}\int\frac{d^{d}k}{(2\pi)^{d}}\bar{u}(p')\frac{\gamma^{\rho}\gamma^{5}i(\slashed{p}'-\slashed{k}+m)\gamma^{\mu}i(\slashed{p}-\slashed{k}+m)\gamma^{\sigma}\gamma^{5}}{[(p'-k)^{2}-m^{2}][(p-k)^{2}-m^{2}]}\,u(p)\,\frac{-ig_{\rho\sigma}}{k^{2}-M_{A}^{2}}
+	\end{equation}
+	
+	或等价地整理为：
+	
+	\begin{equation}
+		\bar{u}(p')(ie)\Gamma_{A}^{\mu}u(p) = g_{A}^{2}e\mu^{2\epsilon}\int\frac{d^{d}k}{(2\pi)^{d}}\frac{\bar{u}(p')\big[\gamma^{\rho}\gamma^{5}(\slashed{p}'-\slashed{k}+m)\gamma^{\mu}(\slashed{p}-\slashed{k}+m)\gamma^{\sigma}\gamma^{5}\big]u(p)\,g_{\rho\sigma}}{[(p'-k)^{2}-m^{2}][(p-k)^{2}-m^{2}](k^{2}-M_{A}^{2})}
+	\end{equation}
+	
+	\section{关键说明与注意事项}
+	
+	\subsection{符号约定：}
+	
+	\begin{itemize}
+		\item $m$ 是圈中费米子的质量。
+		
+		\item $\mu^{2\epsilon}$ 是维度正规化中引入的质量标度，维持耦合常数的量纲。
+		
+		\item $d = 4 - 2\epsilon$ 是正则化维数。
+		
+		\item $\bar{u}(p')$ 和 $u(p)$ 分别是出射和入射费米子的旋量。
+		
+		\item 使用费曼斜线记号：$\slashed{v} = \gamma^{\nu} v_{\nu}$。
+	\end{itemize}
+		\subsection{可能的手征反常：}
+		轴矢量流在量子层面可能不守恒，出现手征反常。在计算闭合费米子圈的图（如轴矢量玻色子的真空极化）时，反常会表现为破坏 Ward 恒等式的项。对于顶点修正，反常也可能在特定极限下出现。这是轴矢量理论与矢量理论（如 QED）的一个本质区别。
+
+	\section{计算结果}
+	By Lorentz covariance and gauge invariance, we expect the vertex function $\Gamma_{A}^{\mu}$ to take the following form:
+	\begin{equation}
+		\bar{u}(p')\, \Gamma^\mu \, u(p) = \bar{u}(p') 
+		\left[ 
+		F_1(q^2) \, \gamma^\mu \;+\; F_2(q^2) \, \frac{i}{2m} \sigma^{\mu\nu} q_\nu 
+		\right] u(p)
+	\end{equation}
+	其中：
+	\begin{itemize}
+		\item $\bar{u}(p')$ 和 $u(p)$ 分别是出射和入射费米子的狄拉克旋量。
+		\item $\Gamma^\mu$ 是完整的顶点算符。
+		\item $F_1(q^2)$ 和 $F_2(q^2)$ 是只依赖于四动量转移平方 $q^2 = (p'-p)^2$ 的形状因子（或称为形状因子）。
+		\item $\sigma^{\mu\nu} = \frac{i}{2} [\gamma^\mu, \gamma^\nu]$。
+		\item $m$ 是费米子的质量。
+	\end{itemize}
+	To project out $F_2(q^2)$ from the vertex function, we replace the external spinors $u$ and $\bar{u}$ with the appropriate projector $\mathcal{F}_\mu^{[F2]}(p,p')$, and take the trace:
+	\begin{equation}
+		F_{2}(q^{2}) = \operatorname{Tr}\bigl[\,\Gamma^{\mu} \, \mathcal{F}_{\mu}^{[F2]}(p, p^{\prime})\,\bigr]
+	\end{equation}
+	Applying this to both sides of (3), we have
+	\begin{equation}
+		ieF_{2}(q^{2})=g_{A}^{2}e\mu^{2\epsilon}\int\frac{d^{d}k}{(2\pi)^{d}}\frac{\operatorname{Tr}\big[\gamma^{\rho}\gamma^{5}(\slashed{p}'-\slashed{k}+m)\gamma^{\mu}(\slashed{p}-\slashed{k}+m)\gamma^{\sigma}\gamma^{5} \mathcal{F}_{\mu}^{[F2]}(p, p^{\prime})\big]\,g_{\rho\sigma}}{[(p'-k)^{2}-m^{2}][(p-k)^{2}-m^{2}](k^{2}-M_{A}^{2})}
+	\end{equation}
+	Now we can use Package-X to compute this integral. We will start with the
+	numerator, with p=p1 and p'=p2.\\
+	最后得到结果为:\\
+	圈积分后($q^2→0$)
+	\begin{equation}
+		\begin{aligned}
+			loop &= \frac{4\left(-8 m^2\left(M^A\right)^2+\left(M^A\right)^4+14 m^4\right) \Lambda\left(m^2, m, M^A\right)}{m^2\left(4 m^2-\left(M^A\right)^2\right)} \\
+			&\quad + \frac{2\left(9 m^2-2\left(M^A\right)^2\right)}{m^2} \\
+			&\quad - \frac{2\left(-6 m^2\left(M^A\right)^2+\left(M^A\right)^4+4 m^4\right) \log \left(\frac{m^2}{\left(M^A\right)^2}\right)}{m^4}
+		\end{aligned}
+	\end{equation}
+	化简为
+	\begin{equation}
+		\begin{aligned}
+			loop &= \frac{4\left(-8m^2\left(M^A\right)^2+\left(M^A\right)^4+14m^4\right)\Lambda\left(m^2, m, M^A\right)}{4m^4-m^2\left(M^A\right)^2}- \frac{4\left(M^A\right)^2}{m^2}  \\
+			&\quad - \frac{2\left(-6m^2\left(M^A\right)^2+\left(M^A\right)^4+4m^4\right)\log\left(\frac{m^2}{\left(M^A\right)^2}\right)}{m^4}+ 18 \\
+		\end{aligned}
+	\end{equation}
+	其中
+	\begin{equation}
+		\Lambda\left(s; m_{0}, m_{1}\right) = \frac{\lambda\left(s, m_{0}^{2}, m_{1}^{2}\right)}{2s} \lim_{\varepsilon \to 0^{+}} \int_{0}^{1} dz \, \frac{1}{s z^{2} + \left(-s + m_{1}^{2} - m_{0}^{2}\right)z + m_{0}^{2} - i\varepsilon}
+		\label{eq:Lambda_def}
+	\end{equation}
+	$ \lambda(x, y, z) = x^2 + y^2 + z^2 - 2xy - 2xz - 2yz $ 是运动学开方函数。\\
+	\subsection*{}
+	$ieF2(0)=g_{A}^{2}e*loop*\frac{i}{16\pi^2}$\\
+	\begin{equation}
+		a_\mu=F2(0)=(g-2)/2=\frac{g_{A}^{2}}{16\pi^2}*loop=
+	\end{equation}
+	\[
+	\frac{1}{16\pi^{2}}(g_{A}^{2})
+	\left(
+	\frac{4\left(-8 m^{2}\left(M^{A}\right)^{2}+\left(M^{A}\right)^{4}+14 m^{4}\right)
+		\Lambda\left(m^{2}, m, M^{A}\right)}{4 m^{4}-m^{2}\left(M^{A}\right)^{2}}
+	\right.
+	\]
+	
+	\[
+	\left.
+	-\frac{4\left(M^{A}\right)^{2}}{m^{2}}
+	-\frac{2\left(-6 m^{2}\left(M^{A}\right)^{2}+\left(M^{A}\right)^{4}+4 m^{4}\right)
+		\log\left(\frac{m^{2}}{\left(M^{A}\right)^{2}}\right)}{m^{4}}
+	+18
+	\right)
+	\]
+	
+	
+	\section{mma计算过程}
+	
+\end{document}
